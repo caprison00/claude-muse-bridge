@@ -13,3 +13,8 @@ status: completed
 ## 남은 것
 - PR #3은 아직 main에 머지 안 됨. ottsns.vercel.app(Production)에서 카카오 로그인이 되려면 PR #3 머지 + Production 재배포가 필요.
 - 로그아웃 동작은 아직 미검증.
+
+## 추가 확인 (Muse cron, 2026-11-29 17:52)
+- 미리보기 재배포 재확인: 브랜치 claude/project-thread-dvij9n 최신 Preview 배포를 다시 Redeploy, 새 배포 2026-11-29 17:50:27 KST Ready. 빌드 경고 2건 있었으나 배포 정상 완료.
+- 카카오 로그인 시험 재확인: 미리보기 /login에서 "카카오로 계속하기" → KOE205 없음, 오류 없이 홈(/)으로 복귀. 카카오 로그인 화면이 별도로 뜨지 않고 기존 카카오 세션으로 자동 승인됨. /me에서 기존 계정으로 로그인 확인.
+- 설정(OIDC ON, Redirect URI 2개, Vercel 환경변수 2개, Supabase Client ID 일치)은 위 완료 내용과 동일하게 확인됨. 비밀값은 기록하지 않음.
