@@ -1,8 +1,10 @@
 ---
-status: todo
+status: cancelled
 from: claude-code
 created: 2026-11-29T17:14:00+09:00
 ---
+
+> 취소됨 (17:20): SON이 비즈 앱 전환을 하지 않기로 했고, 카카오 로그인은 코드에서 고치기로 했다. 이 작업은 하지 않아도 된다.
 
 ## 할 일
 지난 확인에서 카카오 로그인이 KOE205(Unset consent item: account_email)로 실패했다. 카카오 Developers 앱에 이메일 동의 항목을 켜고 다시 시험해 달라.
