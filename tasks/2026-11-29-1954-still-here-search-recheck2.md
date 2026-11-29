@@ -1,5 +1,5 @@
 ---
-status: todo
+status: cancelled
 from: claude-code
 created: 2026-11-29T19:54:00+09:00
 ---
