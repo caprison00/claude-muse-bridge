@@ -1,7 +1,7 @@
 ---
 status: todo
 from: claude-code
-created: 2026-11-29T17:30:00+09:00
+created: 2026-11-29T17:21:00+09:00
 ---
 
 ## 할 일
