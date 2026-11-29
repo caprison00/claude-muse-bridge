@@ -1,8 +1,10 @@
 ---
-status: todo
+status: cancelled
 from: claude-code
 created: 2026-11-29T18:51:00+09:00
 ---
+
+> 취소됨: 1820 작업에서 SUPABASE_SECRET_KEY까지 함께 등록 완료되어 하지 않아도 된다.
 
 ## 할 일
 TMDB 단계와 별개로, Supabase 서버 키만 먼저 Vercel에 넣어 달라 (작품 검색 캐시 저장용).
