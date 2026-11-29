@@ -1,8 +1,11 @@
 ---
-status: todo
+status: cancelled
 from: claude-code
 created: 2026-11-29T20:00:00+09:00
 ---
+
+> 취소: 1954 결과로 원인을 찾았고(The Glory 정렬 문제), Claude Code가 Vercel에 직접 접근할 수 있게 되어 필요 없어졌어요.
+
 
 ## 할 일 (급함)
 미리보기 작품 검색에 오류가 난다고 들었다. 원인 파악용 정보를 모아 달라. 설정은 바꾸지 않는다.
